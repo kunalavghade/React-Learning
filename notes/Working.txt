@@ -1,0 +1,15 @@
+- Initial Rendere
+
+Component Tree   -> React Element Tree 
+                        |
+                    Vertual Dom
+
+When parent updated then all child componet are rendered
+
+
+
+- Reconciliation 
+    - deciedes the operation on DOM Elements to update or delete
+    Ex - Fiber Tree 
+        - Immutable data structure
+        - data can be unpdated async
